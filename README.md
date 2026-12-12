@@ -64,7 +64,7 @@ The following assignments were completed as part of the Applied AI Solutions for
 6. **Project 6 – Chapter 10:** Artificial Neural Networks<br>
 7. **Project 7 – Chapter 16:** Natural Language Processing<br>
 
-## Google Drive Project Folder<br>
+## Link to the Project Notebooks<br>
 
 **View My Machine Learning Project Notebooks:**<br>
-[AI for Business – Google Drive Portfolio](-https://drive.google.com/drive/folders/1p9UTSSiwNjyDo-iaG0vRNUQ1J1vJe0Jt?usp=sharing)<br>
+[AI for Business – Google Drive Portfolio](https://drive.google.com/drive/folders/1p9UTSSiwNjyDo-iaG0vRNUQ1J1vJe0Jt?usp=sharing)<br>
