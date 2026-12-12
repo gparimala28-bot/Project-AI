@@ -1,7 +1,7 @@
 # Applied AI Solutions for Business and Technology<br>
 **Student Name:** [Your Full Name]<br>
 
-## Machine Learning and Artificial Intelligence Portfolio<br>
+## Portfolio overview<br>
 
 This portfolio presents the progression of my studies in Machine Learning and Artificial Intelligence as part of the Applied AI Solutions for Business and Technology course.<br>
 
@@ -9,7 +9,7 @@ Starting out as a novice, I aimed to understand how Machine Learning algorithms 
 
 Throughout the course, I developed a foundation in various Machine Learning methods and gained practical experience using Python and several Machine Learning and Deep Learning libraries.<br>
 
-## 1. Reflection: My Learning Journey<br>
+## Reflection: My Learning Journey<br>
 
 A key insight I gained is that creating a Machine Learning model involves much more than training an algorithm. It includes data exploration, feature preparation, model selection, performance evaluation, and continuous improvement.<br>
 
@@ -46,13 +46,13 @@ I also gained experience dealing with common challenges, including features with
 
 Looking ahead, I would like to build on what I have learned by working with more complex datasets, experimenting with different Machine Learning algorithms, and developing a better understanding of how models are deployed and used in real-world situations.<br>
 
-## 2. AI Statement<br>
+## AI Statement<br>
 
 Throughout this course, I used Generative AI tools such as Google Gemini and ChatGPT to support my learning and help me understand unfamiliar topics. These tools were particularly useful for troubleshooting coding errors, understanding Python functions, comparing Machine Learning techniques, and interpreting model performance and results.<br>
 
 I used these tools mainly for guidance and clarification while remaining actively involved in the learning process. I continued to write and practice my own code, experiment with different models, and apply what I learned through hands-on project work. This helped me develop my own understanding of the concepts rather than relying entirely on AI-generated answers.<br>
 
-## 3. Projects Completed in This Course<br>
+## Projects Completed in This Course<br>
 
 The following assignments were completed as part of the Applied AI Solutions for Business and Technology curriculum:<br>
 
@@ -64,7 +64,7 @@ The following assignments were completed as part of the Applied AI Solutions for
 6. **Project 6 – Chapter 10:** Artificial Neural Networks<br>
 7. **Project 7 – Chapter 16:** Natural Language Processing<br>
 
-## 4. Google Drive Project Folder<br>
+## Google Drive Project Folder<br>
 
 **View My Machine Learning Project Notebooks:**<br>
 [AI for Business – Google Drive Portfolio](-https://drive.google.com/drive/folders/1p9UTSSiwNjyDo-iaG0vRNUQ1J1vJe0Jt?usp=sharing)<br>
